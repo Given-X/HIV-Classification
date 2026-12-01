@@ -1,0 +1,28 @@
+{
+  "data_root": "D:\\BaiduNetdiskDownload\\熊本大学 讲义资料\\修士论文\\2026.1.9来自老师的图像数据\\merged_train_test_C_80px_20261130_142655_313355",
+  "model": "ResNet18",
+  "pretrained": "ImageNet DEFAULT",
+  "seed": 42,
+  "device": "cpu",
+  "batch_size": 16,
+  "epochs": 30,
+  "lr": 0.0001,
+  "weight_decay": 0.01,
+  "optimizer": "AdamW",
+  "loss": "CrossEntropyLoss",
+  "augmentation": false,
+  "class_weights": false,
+  "backbone_frozen": true,
+  "batchnorm_frozen": true,
+  "dropout": 0.5,
+  "class_to_idx": {
+    "immature": 0,
+    "mature": 1
+  },
+  "unresolved_previous_audit": [
+    "img1362",
+    "img1420"
+  ],
+  "test_used_for_model_selection": false,
+  "torch_version": "2.14.1+cpu"
+}
