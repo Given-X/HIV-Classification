@@ -1,0 +1,7 @@
+﻿split,source,immature,mature,total
+train,teacher,76,29,105
+train,public,296,1119,1415
+train,ALL,372,1148,1520
+test,teacher,19,21,40
+test,public,56,329,385
+test,ALL,75,350,425
